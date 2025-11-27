@@ -1,4 +1,3 @@
-
 import os
 from environs import Env
 from fastapi import FastAPI
@@ -27,10 +26,6 @@ app.include_router(index.router)
 app.include_router(menu.router)
 app.include_router(about.router)
 app.include_router(service.router)
-
-
-
-
 
 @app.post("/webhook")
 async def telegram_webhook(request: Request):
